@@ -1,0 +1,56 @@
+.Num {
+    display: flex;
+    justify-content: center;
+    height: 1000px;
+}
+
+.square {
+    margin-top: 100px;
+    width: 360px;
+    height: 590px;
+    background-color: black;
+    border-radius: 20px;
+}
+
+.numbers {
+    display: flex;
+    flex-direction: column;
+    width: 50px;
+    height: 300px;
+    position: absolute;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 380px;
+    margin-right: 260px;
+}
+
+.numbers button {
+    width: 70px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+
+.inputs {
+    position: absolute;
+    margin-top: 160px;
+}
+
+.inputs input {
+    font-size: 50px;
+    border: none;
+    outline: none;
+    width: 300px;
+    height: 190px;
+    border-radius: 20px;
+    border: 3px solid #4e4e4e;
+    background-color: #59545476;
+    color: white;
+}
+
